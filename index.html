@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <link rel="stylesheet" href="{{base}}assets/site.css">
+  <script src="{{base}}assets/site.js" defer></script>
+</head>
+<body class="wrap">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="topbar">
+      <time id="edition-date" datetime="{{editionISO}}">{{date}}</time>
+      <button id="theme" type="button" hidden aria-pressed="false">Dark mode</button>
+    </div>
+    <div class="mast"><a href="{{base}}">{{author}}</a></div>
+    <nav class="nav" aria-label="Main navigation">{{nav}}</nav>
+  </header>
+  <main id="main" tabindex="-1">{{content}}</main>
+  <footer>&copy; <span id="year">{{year}}</span> {{author}}. All articles are the work of the author. <a href="{{base}}contact/">Contact</a></footer>
+</body>
+</html>
+
